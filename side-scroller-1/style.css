@@ -1,0 +1,22 @@
+html {
+  overflow: hidden;
+}
+
+body, * {
+  margin: 0;
+  padding: 0;
+  background-color: blue;
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+}
+
+canvas {
+  align-self: center;
+}
+
+#dimensions {
+  position: absolute;
+  z-index: 1000;
+  color: white;
+}
